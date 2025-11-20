@@ -1,0 +1,3 @@
+C:\Users\KushenyaevID\Downloads\homework_19_crud-main\homework_19_crud-main\obj\Debug\Homework19.csproj.AssemblyReference.cache
+C:\Users\KushenyaevID\Downloads\homework_19_crud-main\homework_19_crud-main\obj\Debug\Homework19.Form1.resources
+C:\Users\KushenyaevID\Downloads\homework_19_crud-main\homework_19_crud-main\obj\Debug\Homework19.csproj.GenerateResource.cache
